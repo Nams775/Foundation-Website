@@ -1,0 +1,629 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #FAF9F6;
+    color: #2D3748;
+    line-height: 1.7;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #5E8B7E;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2D3748;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #5E8B7E;
+}
+
+/* Buttons */
+.primary-btn,
+.secondary-btn,
+.donate-btn,
+.donate-big-btn {
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.primary-btn,
+.donate-btn,
+.donate-big-btn {
+    background: #5E8B7E;
+    color: white;
+    padding: 14px 28px;
+}
+
+.secondary-btn {
+    border: 2px solid #5E8B7E;
+    color: #5E8B7E;
+    padding: 12px 26px;
+}
+
+.primary-btn:hover,
+.donate-btn:hover,
+.donate-big-btn:hover {
+    transform: translateY(-2px);
+}
+
+.secondary-btn:hover {
+    background: #5E8B7E;
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 8%;
+    gap: 40px;
+    min-height: 90vh;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.tagline {
+    color: #5E8B7E;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #4A5568;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+/* Page Hero */
+.page-hero {
+    text-align: center;
+    padding: 60px 10% 30px;
+}
+
+.page-hero h1 {
+    font-size: 46px;
+    margin-bottom: 15px;
+}
+
+.page-hero p {
+    color: #4A5568;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* General Section */
+.content-section,
+.about-section,
+.impact-section,
+.volunteer-section,
+.donation-section {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.content-section h2,
+.about-section h2,
+.impact-section h2,
+.volunteer-section h2,
+.donation-section h2 {
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+.content-section p,
+.about-section p,
+.volunteer-section p,
+.donation-section p {
+    max-width: 800px;
+    margin: auto;
+    color: #4A5568;
+}
+
+/* Cards */
+.impact-cards,
+.donation-cards,
+.mission-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card,
+.donation-card,
+.mission-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover,
+.donation-card:hover,
+.mission-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Forms */
+.volunteer-form,
+.contact-form {
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+input,
+textarea {
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #5E8B7E;
+}
+
+/* Footer */
+footer {
+    background: white;
+    text-align: center;
+    padding: 25px 10%;
+    margin-top: 20px;
+}
+
+footer h3 {
+    color: #5E8B7E;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin-top: 15px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #2D3748;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    color: #5E8B7E;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .page-hero h1 {
+        font-size: 36px;
+    }
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #5E8B7E;
+}
+
+.logo-img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+@media screen and (max-width: 992px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 5%;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 550px;
+    }
+
+    .impact-cards,
+    .donation-cards,
+    .mission-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Devices */
+@media screen and (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 50px 20px;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+        line-height: 1.3;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .primary-btn,
+    .secondary-btn,
+    .donate-btn,
+    .donate-big-btn {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+
+    /* Sections */
+    .content-section,
+    .about-section,
+    .impact-section,
+    .volunteer-section,
+    .donation-section {
+        padding: 60px 20px;
+    }
+
+    .content-section h2,
+    .about-section h2,
+    .impact-section h2,
+    .volunteer-section h2,
+    .donation-section h2 {
+        font-size: 28px;
+    }
+
+    .page-hero h1 {
+        font-size: 32px;
+    }
+
+    /* Cards */
+    .impact-cards,
+    .donation-cards,
+    .mission-section {
+        grid-template-columns: 1fr;
+    }
+
+    .card,
+    .donation-card,
+    .mission-card {
+        padding: 25px;
+    }
+
+    /* Forms */
+    .volunteer-form,
+    .contact-form {
+        width: 100%;
+    }
+
+    input,
+    textarea {
+        font-size: 15px;
+    }
+
+    /* Footer */
+    .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* Small Phones */
+@media screen and (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .page-hero h1 {
+        font-size: 26px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .logo-img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fade Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply animation */
+.hero-text,
+.hero-image,
+.card,
+.donation-card,
+.mission-card,
+.content-section,
+.volunteer-section,
+.about-section {
+    animation: fadeUp 1s ease;
+}
+
+/* Hover effects */
+.card:hover,
+.donation-card:hover,
+.mission-card:hover {
+    transform: translateY(-8px);
+    transition: 0.3s ease;
+}
+
+/* Button hover */
+.primary-btn:hover,
+.secondary-btn:hover,
+.donate-btn:hover {
+    transform: scale(1.05);
+}
+/* DARK MODE */
+
+.dark-mode {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+}
+
+/* Navbar */
+.dark-mode .navbar {
+    background: #1E1E1E !important;
+    box-shadow: none;
+}
+
+/* Hero Section */
+.dark-mode .hero,
+.dark-mode .page-hero,
+.dark-mode .about-section,
+.dark-mode .impact-section,
+.dark-mode .volunteer-section,
+.dark-mode .donation-section,
+.dark-mode .content-section {
+    background: #121212 !important;
+    color: #ffffff !important;
+}
+
+/* Text */
+.dark-mode p,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode a,
+.dark-mode li {
+    color: #ffffff !important;
+}
+
+/* Cards */
+.dark-mode .card,
+.dark-mode .donation-card,
+.dark-mode .mission-card {
+    background: #1E293B !important;
+    color: white !important;
+}
+
+/* Forms */
+.dark-mode input,
+.dark-mode textarea {
+    background: #1E293B !important;
+    color: white !important;
+    border: 1px solid #555;
+}
+
+/* Footer */
+.dark-mode footer {
+    background: #1E1E1E !important;
+    color: white !important;
+}
+
+/* Button */
+#dark-mode-toggle {
+    border: none;
+    background: #5E8B7E;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+/* Gallery Images */
+.gallery-img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    transition: 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* Hover Effect */
+.gallery-img:hover {
+    transform: scale(1.03);
+}
